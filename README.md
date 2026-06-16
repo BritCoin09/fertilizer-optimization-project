@@ -6,9 +6,12 @@ This project builds a data‑driven fertilizer optimization model using real glo
 
 ### 🔗 Interactive Colab Notebook
 
-Run the full project here:
+[Open in Google Colab](https://colab.research.google.com/drive/117UO7N6vyvY0h3V5pj-9jA4PuV1RpC1S)
 
-https://colab.research.google.com/drive/117UO7N6vyvY0h3V5pj-9jA4PuV1RpC1S
+
+### 🎥 Project Walkthrough (YouTube)
+
+[Watch the full video breakdown here:](https://youtu.be/gJ0e2b01sNo)
 
 ### 📊 Project Overview
 
@@ -35,10 +38,6 @@ This notebook walks through:
 - Phosphorus (P): #8D6E63
 
 - Potassium (K): #F9A825
-
-### 🎥 Project Walkthrough (YouTube)
-
-[Watch the full video breakdown here:](https://youtu.be/gJ0e2b01sNo)
 
 ### 🧠 Key Skills Demonstrated
 
