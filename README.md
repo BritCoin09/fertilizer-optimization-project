@@ -1,4 +1,4 @@
-#🌾 Fertilizer Optimization Project
+# 🌾 Fertilizer Optimization Project
 
 Dynamic Crop Yield Modeling Using FAOSTAT Global Fertilizer & Production Data
 
