@@ -76,3 +76,9 @@ Data Scientist
  
 
 [LinkedIn](https://www.linkedin.com/in/britny-chambers)
+
+### 🧩 Reusable Template
+
+If you want to build your own version of this project, here’s the template:
+
+[Dynamic Fertilizer Optimization Template](https://youtu.be/iBlmUMO7Ltc)
